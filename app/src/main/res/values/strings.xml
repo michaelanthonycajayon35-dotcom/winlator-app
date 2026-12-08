@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Winlator</string>
+    <string name="app_name">SAMP Desktop</string>
     <string name="run">Run</string>
     <string name="edit">Edit</string>
     <string name="remove">Remove</string>
@@ -359,4 +359,17 @@
     <string name="fgs_notification_content_else">Winlator is running in the background</string>
     <string name="save_mem_on_run_from_steam">Save memory on run from Steam</string>
     <string name="present_mode">Present Mode</string>
+    <string name="made_by">Made by Michaelanthonycajayon</string>
+    <string name="samp_play">Play SA-MP</string>
+    <string name="samp_game_path">samp.exe path</string>
+    <string name="samp_game_path_hint">D:\\GTA San Andreas\\samp.exe</string>
+    <string name="samp_nickname">Nickname</string>
+    <string name="samp_server">Server (IP:port)</string>
+    <string name="samp_profile">Performance profile</string>
+    <string name="samp_profile_low">Low (800x450)</string>
+    <string name="samp_profile_medium">Medium (1280x720)</string>
+    <string name="samp_profile_high">High (1920x1080)</string>
+    <string name="samp_no_container">Create a container first (menu: Containers).</string>
+    <string name="samp_not_found">samp.exe not found. Check the path. D: is your Download folder, E: is internal storage.</string>
+    <string name="samp_help">Put your GTA San Andreas folder (with SA-MP installed) in the Download folder, then tap Play.</string>
 </resources>
