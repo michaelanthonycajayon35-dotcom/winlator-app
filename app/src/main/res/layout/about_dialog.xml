@@ -42,6 +42,13 @@
                     android:layout_height="wrap_content"
                     android:textSize="14sp"
                     android:textColor="?attr/colorSecondaryText" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="14sp"
+                    android:textColor="?attr/colorPrimaryText"
+                    android:text="@string/made_by" />
             </LinearLayout>
 
             <ImageView
